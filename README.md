@@ -46,8 +46,7 @@ To view the project locally:
 
 ## Live Website
 
-[Add the official Reignvella website URL here]
-
+https://thereignvellamenu.com
 ## Developer
 
 **P3LLATHEGR8**
